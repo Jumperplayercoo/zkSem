@@ -1,0 +1,6 @@
+{
+  "id": "BIGINT-01",
+  "expected": [
+    {"type": "StaticFinding", "subtype": "mismatching_bit_lengths"}
+  ]
+}

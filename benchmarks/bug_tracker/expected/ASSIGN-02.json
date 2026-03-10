@@ -1,0 +1,6 @@
+{
+  "id": "ASSIGN-02",
+  "expected": [
+    {"type": "StaticFinding", "subtype": "assigned_not_constrained"}
+  ]
+}

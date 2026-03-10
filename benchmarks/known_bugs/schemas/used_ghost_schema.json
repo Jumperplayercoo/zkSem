@@ -1,0 +1,6 @@
+{
+  "fields": [
+    { "name": "used", "type": "u64", "min": 0, "max": 1000 },
+    { "name": "ghost", "type": "u64", "min": 0, "max": 1000 }
+  ]
+}

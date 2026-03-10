@@ -1,0 +1,8 @@
+{
+  "fields": [
+    { "name": "divisor", "type": "u64", "min": 1, "max": 1000000 },
+    { "name": "quotient", "type": "u64", "min": 0, "max": 1000000 },
+    { "name": "remainder", "type": "u64", "min": 0, "max": 1000000 },
+    { "name": "dividend", "type": "u64", "min": 0, "max": 1000000 }
+  ]
+}

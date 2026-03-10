@@ -1,0 +1,6 @@
+{
+  "fields": [
+    { "name": "msgByte", "type": "u64", "min": 0, "max": 1024 },
+    { "name": "marker", "type": "u64", "min": 0, "max": 10 }
+  ]
+}

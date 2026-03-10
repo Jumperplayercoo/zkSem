@@ -1,0 +1,76 @@
+{
+    "fields":  [
+                   {
+                       "name":  "a0",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "b0",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "a1",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "b1",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "a2",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "b2",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "a3",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "b3",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "a4",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "b4",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "a5",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "b5",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   }
+               ]
+}

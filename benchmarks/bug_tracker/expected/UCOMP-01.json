@@ -1,0 +1,6 @@
+{
+  "id": "UCOMP-01",
+  "expected": [
+    {"type": "StaticFinding", "subtype": "missing_output_check"}
+  ]
+}

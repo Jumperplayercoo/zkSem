@@ -1,0 +1,6 @@
+{
+  "fields": [
+    { "name": "lhs", "type": "u64", "min": 0, "max": 1000000 },
+    { "name": "rhs", "type": "u64", "min": 0, "max": 1000000 }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "fields": [
+    { "name": "flag", "type": "u64", "min": 0, "max": 4 },
+    { "name": "x", "type": "u64", "min": 0, "max": 1000 }
+  ]
+}

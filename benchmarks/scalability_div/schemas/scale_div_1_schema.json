@@ -1,0 +1,22 @@
+{
+    "fields":  [
+                   {
+                       "name":  "num0",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "den0",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "quo0",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   }
+               ]
+}

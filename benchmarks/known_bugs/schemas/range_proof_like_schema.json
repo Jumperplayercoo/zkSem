@@ -1,0 +1,6 @@
+{
+  "fields": [
+    { "name": "in", "type": "u64", "min": 0, "max": 100000 },
+    { "name": "max_abs_value", "type": "u64", "min": 0, "max": 100000 }
+  ]
+}

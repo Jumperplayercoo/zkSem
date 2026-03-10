@@ -1,0 +1,8 @@
+bug_id,category,path,schema_path,expected_oracle,notes
+assigned_not_constrained_mul,assigned_not_constrained,benchmarks/known_bugs/circuits/assigned_not_constrained_mul_bug.circom,benchmarks/known_bugs/schemas/abc_small.json,static_finding+dynamic_witness_fail,MiMC-style `<--` assignment not tied to RHS by constraint
+missing_booleanity_mux,mismatching_bit_lengths,benchmarks/known_bugs/circuits/missing_booleanity_mux_bug.circom,benchmarks/known_bugs/schemas/mux_schema.json,static_finding+dynamic_constraint_fail,Selector is not constrained to {0,1}
+comparator_output_ignored,missing_output_check,benchmarks/known_bugs/circuits/comparator_output_ignored_bug.circom,benchmarks/known_bugs/schemas/ab_small.json,static_finding,Comparator output exists but is never checked
+range_proof_like_no_num2bits,mismatching_bit_lengths,benchmarks/known_bugs/circuits/range_proof_like_no_num2bits_bug.circom,benchmarks/known_bugs/schemas/range_proof_like_schema.json,static_finding,LessThan used without explicit Num2Bits range check
+unused_public_input,unused_public_input,benchmarks/known_bugs/circuits/unused_public_input_bug.circom,benchmarks/known_bugs/schemas/used_ghost_schema.json,static_finding,Public input declared but not consumed in constraints
+nullifier_range_gap,arithmetic_overflow_underflow,benchmarks/known_bugs/circuits/nullifier_range_gap_bug.circom,benchmarks/known_bugs/schemas/nullifier_schema.json,static_finding,Nullifier-like input has no explicit field/range check
+index_bitlength_gap,mismatching_bit_lengths,benchmarks/known_bugs/circuits/index_bitlength_gap_bug.circom,benchmarks/known_bugs/schemas/index_schema.json,static_finding,Index-like signal missing bit-length constraint

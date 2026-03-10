@@ -1,0 +1,6 @@
+{
+  "id": "PLONK0-01",
+  "expected": [
+    {"type": "StaticFinding", "subtype": "missing_output_check"}
+  ]
+}

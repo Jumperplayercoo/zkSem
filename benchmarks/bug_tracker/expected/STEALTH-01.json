@@ -1,0 +1,6 @@
+{
+  "id": "STEALTH-01",
+  "expected": [
+    {"type": "StaticFinding", "subtype": "arithmetic_overflow_underflow"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "FROZEN-01",
+  "expected": [
+    {"type": "StaticFinding", "subtype": "unused_public_input"}
+  ]
+}

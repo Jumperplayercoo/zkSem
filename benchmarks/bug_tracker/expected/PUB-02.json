@@ -1,0 +1,6 @@
+{
+  "id": "PUB-02",
+  "expected": [
+    {"type": "StaticFinding", "subtype": "unused_public_input"}
+  ]
+}

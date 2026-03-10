@@ -1,0 +1,16 @@
+# Rust
+target/
+Cargo.lock
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Node
+node_modules/
+
+# zkSem outputs
+out/

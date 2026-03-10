@@ -1,0 +1,7 @@
+{
+  "fields": [
+    { "name": "a", "type": "u64", "min": 0, "max": 1000 },
+    { "name": "b", "type": "u64", "min": 0, "max": 1000 },
+    { "name": "s", "type": "u64", "min": 0, "max": 10 }
+  ]
+}

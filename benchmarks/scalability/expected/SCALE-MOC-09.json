@@ -1,0 +1,9 @@
+{
+    "id":  "SCALE-MOC-09",
+    "expected":  [
+                     {
+                         "type":  "StaticFinding",
+                         "subtype":  "missing_output_check"
+                     }
+                 ]
+}

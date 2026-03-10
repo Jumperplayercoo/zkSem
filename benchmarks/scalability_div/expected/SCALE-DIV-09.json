@@ -1,0 +1,8 @@
+{
+    "id":  "SCALE-DIV-09",
+    "expected":  [
+                     {
+                         "type":  "ConstraintFail"
+                     }
+                 ]
+}

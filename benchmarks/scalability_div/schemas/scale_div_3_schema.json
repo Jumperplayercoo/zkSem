@@ -1,0 +1,58 @@
+{
+    "fields":  [
+                   {
+                       "name":  "num0",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "den0",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "quo0",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "num1",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "den1",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "quo1",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "num2",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "den2",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   },
+                   {
+                       "name":  "quo2",
+                       "type":  "u64",
+                       "min":  0,
+                       "max":  1000
+                   }
+               ]
+}

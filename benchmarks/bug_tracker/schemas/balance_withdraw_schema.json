@@ -1,0 +1,6 @@
+{
+  "fields": [
+    { "name": "currentBalance", "type": "u64", "min": 0, "max": 1000000 },
+    { "name": "withdrawAmount", "type": "u64", "min": 0, "max": 1000000 }
+  ]
+}

@@ -6,7 +6,7 @@ Core pipeline per test:
 1. Compile circuit (`circom --r1cs --wasm --sym`)
 2. Generate witness (`node generate_witness.js`)
 3. Check constraints (`snarkjs wtns check`)
-4. Optionally run metamorphic variants and compare behavior/witnesses
+4. Run metamorphic variants and compare behavior/witnesses
 
 ## Main Commands
 
@@ -56,7 +56,7 @@ python .\scripts\aggregate_scalability_runs.py --input-glob "out/analysis/scalab
 ```
 
 See `RUNBOOK.md` for full reproducibility and experiment workflows.
-See `docs/CASE_STUDIES.md` for demo-ready bug case studies and `docs/RESULTS_TABLE_TEMPLATE.csv` for report tables.
+See `docs/CASE_STUDIES.md` for bug case studies and `docs/RESULTS_TABLE_TEMPLATE.csv` for report tables.
 
 ## Output Layout
 
@@ -78,5 +78,5 @@ See `docs/CASE_STUDIES.md` for demo-ready bug case studies and `docs/RESULTS_TAB
   - `public_io`: compare only public interface witness prefix (`1 + nOutputs + nPublicInputs`)
   - `full_witness`: also compare full witness vectors when both runs pass
 - `--metamorphic_only` (validate only): restricts expected-token matching to metamorphic findings.
-  Non-metamorphic expected tokens are ignored in this mode.
+  Non-metamorphic expected tokens are ignored.
   If a case has no required metamorphic tokens, validation passes when all observed metamorphic findings are optional.

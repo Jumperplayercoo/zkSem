@@ -101,7 +101,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\run_scalability_param_sweep_w
   -NoPlots
 ```
 
-## 4. Output Artifacts
+## 4. Output Logs
 
 - Per-run validate reports:
   - `out/validate/validate_<timestamp>.json`
@@ -117,10 +117,3 @@ powershell -ExecutionPolicy Bypass -File .\scripts\run_scalability_param_sweep_w
   - `out/analysis/*aggregate*/suite_summary.csv`
   - `out/analysis/*aggregate*/report.md`
 
-## 5. Presentation Checklist
-
-- Use `per_case_metrics.csv` for raw numbers.
-- Use `trend_summary.csv` for slope/R2 statements.
-- Use aggregate `per_case_metrics_agg.csv` for mean/std claims.
-- Use PNG charts directly in slides.
-- Include one reproducer path from `out/reproducers/<signature>/` per case study.
